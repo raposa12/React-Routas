@@ -1,0 +1,28 @@
+/*para colocar um do lado do outro imagem e os textos*/
+.contato {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.dados {
+  /*pra ajustar*/
+  padding: 0px;
+  list-style: none;
+}
+
+.dados li {
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 0.8rem;
+}
+
+/*pra colocar um estilo antes das informaçoes*/
+.dados li::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 2px;
+  background: #ddd;
+  margin-right: 10px;
+}

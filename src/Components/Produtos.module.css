@@ -1,0 +1,10 @@
+/*pra colocar os produtos um ao lado do outro*/
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.nome {
+  margin: 0.5rem 0;
+}
